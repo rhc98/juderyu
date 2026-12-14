@@ -1,0 +1,10 @@
+body { margin: 0; background: #faf8f3; color: #222; font: 16px/1.7 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+h1 { font-size: 28px; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 32px 0 8px; }
+.lead { font-size: 18px; }
+.meta { color: #777; font-size: 14px; margin-top: 0; }
+.links { margin-top: 40px; }
+a { color: #1f5fbf; }
+code { background: #efece4; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+li { margin-bottom: 6px; }

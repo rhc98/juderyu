@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 — 주드류 채널 업로드 도구</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p><a href="index.html">← 주드류 채널 업로드 도구</a></p>
+<h1>개인정보처리방침</h1>
+<p class="meta">시행일 2026-12-14</p>
+
+<p>이 방침은 주드류가 운영하는 YouTube 채널(<a href="index.html">채널 목록</a>)에 영상을 올리려고 운영자가 직접 쓰는 업로드 도구(이하 "도구")가 Google 사용자 데이터를 어떻게 다루는지 설명합니다. 도구의 사용자는 운영자 한 사람뿐입니다.</p>
+
+<h2>1. 접근하는 데이터</h2>
+<p>도구는 Google OAuth로 <code>https://www.googleapis.com/auth/youtube.upload</code> 권한 하나만 요청합니다. 이 권한으로 운영자 본인 채널에 영상을 올리고 제목·설명·태그 같은 영상 정보를 적습니다. 시청 기록, 구독, 댓글, 채널 분석, 이메일 주소 등 다른 데이터는 요청하지도 읽지도 않습니다.</p>
+
+<h2>2. 쓰는 방법</h2>
+<p>받은 권한은 운영자가 만든 영상을 운영자 채널에 비공개로 올리는 데에만 씁니다. 광고, 프로필 분석, 데이터 판매에 쓰지 않습니다.</p>
+
+<h2>3. 저장</h2>
+<ul>
+<li>저장하는 것은 OAuth 리프레시 토큰 하나입니다. 운영자의 컴퓨터, 운영자가 빌려 쓰는 서버, 운영자의 클라우드 개발 환경에 운영자만 읽을 수 있는 설정 값으로 둡니다.</li>
+<li>액세스 토큰은 업로드하는 동안 메모리에서만 쓰고 저장하지 않습니다.</li>
+<li>YouTube API 응답 가운데 영상 ID·주소·채널 ID·공개 상태만 운영자의 작업 기록에 남깁니다.</li>
+</ul>
+
+<h2>4. 공유</h2>
+<p>Google 사용자 데이터를 제3자에게 넘기거나 팔지 않습니다. 데이터는 YouTube API(Google)로만 전송됩니다.</p>
+
+<h2>5. 삭제와 권한 철회</h2>
+<p>운영자는 <a href="https://myaccount.google.com/permissions">Google 계정의 타사 앱 권한 페이지</a>에서 언제든 도구의 접근 권한을 철회할 수 있습니다. 철회하면 저장된 토큰은 더 이상 쓸 수 없으며, 운영자는 남은 토큰 값을 지웁니다.</p>
+
+<h2>6. Google·YouTube 정책</h2>
+<p>도구는 YouTube API 서비스를 사용합니다. 업로드된 영상과 계정에는 <a href="https://www.youtube.com/t/terms">YouTube 서비스 약관</a>과 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>이 적용됩니다. 도구가 Google API에서 받은 정보를 쓰는 방식은 제한적 사용(Limited Use) 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
+
+<h2>7. 문의</h2>
+<p>이 방침에 대한 문의는 <a href="https://www.youtube.com/@juderyu_it/about">채널 정보 페이지</a>나 채널 영상의 댓글로 남겨 주세요.</p>
+
+<h2>8. 변경</h2>
+<p>방침을 바꾸면 이 페이지를 고치고 시행일을 새로 적습니다.</p>
+</main>
+</body>
+</html>
